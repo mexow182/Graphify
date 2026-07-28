@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taco Carpa — Tacos al pastor en Saltillo, Coahuila</title>
+<meta name="description" content="Taco Carpa: tacos al pastor, bistec, gringas y papas asadas en Blvd. Mirasierra 334, Saltillo. Desde 2014. Para llevar y a domicilio.">
+<meta name="theme-color" content="#14100e">
+
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Taco Carpa — Saltillo, Coahuila">
+<meta property="og:description" content="Tacos al pastor de trompo, bistec, gringas y papas asadas. Blvd. Mirasierra 334, Saltillo.">
+<meta property="og:locale" content="es_MX">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 23a13 13 0 0 1 26 0z' fill='%23f2a71b'/%3E%3Cpath d='M6 23a10 10 0 0 1 20 0z' fill='%23e2521d'/%3E%3Ccircle cx='12' cy='19' r='1.6' fill='%237cb342'/%3E%3Ccircle cx='20' cy='20' r='1.4' fill='%237cb342'/%3E%3C/svg%3E">
+
+<link rel="preload" href="fonts/anton-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Taco Carpa",
+  "servesCuisine": ["Mexicana", "Taquería"],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Blvd. Mirasierra 334",
+    "addressLocality": "Saltillo",
+    "addressRegion": "Coahuila",
+    "addressCountry": "MX"
+  },
+  "telephone": "+52-844-413-3232",
+  "priceRange": "$",
+  "openingHours": ["Mo-Fr 12:00-22:00", "Sa-Su 13:00-23:00"]
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="#inicio" aria-label="Taco Carpa, inicio">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M3 23a13 13 0 0 1 26 0z" fill="#f2a71b"/>
+        <path d="M6 23a10 10 0 0 1 20 0z" fill="#e2521d"/>
+        <circle cx="12" cy="19" r="1.6" fill="#7cb342"/>
+        <circle cx="20" cy="20" r="1.4" fill="#7cb342"/>
+      </svg>
+      <span class="brand__text">Taco<em>Carpa</em></span>
+    </a>
+
+    <nav class="nav__links" aria-label="Navegación principal">
+      <a href="#menu">Menú</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#horarios">Horarios</a>
+    </nav>
+
+    <a class="btn btn--call" href="tel:+528444133232">
+      <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .58 3.6 1 1 0 0 1-.25 1z"/></svg>
+      <span>Llamar</span>
+    </a>
+
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navDrawer" aria-label="Abrir menú de navegación">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="nav__drawer" id="navDrawer" hidden>
+    <a href="#menu">Menú</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#ubicacion">Ubicación</a>
+    <a href="#horarios">Horarios</a>
+    <a href="#pedidos">Pedir a domicilio</a>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- ── Hero ─────────────────────────────────────────────── -->
+  <section class="hero" id="inicio">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="wrap hero__inner">
+
+      <div class="hero__copy">
+        <p class="eyebrow">
+          <span class="dot" aria-hidden="true"></span>
+          Saltillo, Coahuila · Desde 2014
+        </p>
+
+        <h1 class="hero__title">
+          El taco al pastor<br>
+          que Saltillo<br>
+          <span class="hl">no se calla</span>
+        </h1>
+
+        <p class="hero__lead">
+          Trompo a la vista, tortilla recién puesta y porciones que se sienten.
+          Bistec, gringas, papas asadas y quesadillas en Blvd. Mirasierra.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg" href="#menu">Ver el menú</a>
+          <a class="btn btn--ghost btn--lg" href="#ubicacion">Cómo llegar</a>
+        </div>
+
+        <div class="hero__status" id="statusCard" aria-live="polite">
+          <span class="status__pill" id="statusPill">
+            <span class="status__dot" aria-hidden="true"></span>
+            <span id="statusText">Consultando horario…</span>
+          </span>
+          <span class="status__detail" id="statusDetail"></span>
+        </div>
+      </div>
+
+      <div class="hero__art" aria-hidden="true">
+        <div class="plate">
+          <!-- viewBox recortado al dibujo: un lienzo cuadrado dejaba media
+               pantalla vacía arriba del taco en móvil. -->
+          <svg viewBox="46 146 308 168" class="plate__svg">
+            <defs>
+              <radialGradient id="gTort" cx="50%" cy="35%">
+                <stop offset="0%" stop-color="#fbe3ab"/>
+                <stop offset="100%" stop-color="#e8c078"/>
+              </radialGradient>
+              <linearGradient id="gMeat" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#e2521d"/>
+                <stop offset="100%" stop-color="#a8300c"/>
+              </linearGradient>
+            </defs>
+
+            <!-- tortilla -->
+            <path d="M60 300a140 140 0 0 1 280 0z" fill="url(#gTort)"/>
+            <path d="M60 300a140 140 0 0 1 280 0z" fill="none" stroke="#c99b52" stroke-width="3"/>
+            <!-- carne -->
+            <path d="M92 288a108 108 0 0 1 216 0z" fill="url(#gMeat)"/>
+            <!-- piña -->
+            <circle cx="150" cy="252" r="11" fill="#f2a71b"/>
+            <circle cx="248" cy="264" r="9" fill="#f2a71b"/>
+            <circle cx="200" cy="238" r="7" fill="#ffcb52"/>
+            <!-- cilantro / cebolla -->
+            <circle cx="122" cy="276" r="6" fill="#7cb342"/>
+            <circle cx="186" cy="272" r="5" fill="#7cb342"/>
+            <circle cx="276" cy="282" r="6" fill="#7cb342"/>
+            <circle cx="168" cy="286" r="5" fill="#fdf6ec"/>
+            <circle cx="232" cy="280" r="5" fill="#fdf6ec"/>
+            <circle cx="292" cy="292" r="4" fill="#fdf6ec"/>
+          </svg>
+          <span class="steam s1"></span>
+          <span class="steam s2"></span>
+          <span class="steam s3"></span>
+        </div>
+      </div>
+    </div>
+
+    <ul class="ticker" aria-hidden="true">
+      <li>Al pastor</li><li>·</li><li>Bistec</li><li>·</li><li>Gringas</li><li>·</li>
+      <li>Papas asadas</li><li>·</li><li>Quesadillas</li><li>·</li><li>Burritos</li><li>·</li>
+      <li>Tortas</li><li>·</li>
+      <li>Al pastor</li><li>·</li><li>Bistec</li><li>·</li><li>Gringas</li><li>·</li>
+      <li>Papas asadas</li><li>·</li><li>Quesadillas</li><li>·</li><li>Burritos</li><li>·</li>
+      <li>Tortas</li><li>·</li>
+    </ul>
+  </section>
+
+  <!-- ── Tiras de confianza ───────────────────────────────── -->
+  <section class="stats" aria-label="Datos del negocio">
+    <div class="wrap stats__grid">
+      <div class="stat">
+        <span class="stat__num">4.1<span class="stat__of">/5</span></span>
+        <span class="stat__label">Calificación pública con más de 1,000 reseñas</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num">2014</span>
+        <span class="stat__label">Sirviendo en Saltillo desde entonces</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num">$</span>
+        <span class="stat__label">Precio accesible, porción generosa</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num">🌮</span>
+        <span class="stat__label">Para comer aquí, llevar o a domicilio</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Menú ─────────────────────────────────────────────── -->
+  <section class="section" id="menu">
+    <div class="wrap">
+      <header class="section__head">
+        <p class="eyebrow eyebrow--dark">La carta</p>
+        <h2 class="section__title">Lo que sale del trompo</h2>
+        <p class="section__sub">
+          Nuestras especialidades de siempre. Pregunta por el precio del día en
+          sucursal o por teléfono: la carta se ajusta con la temporada.
+        </p>
+      </header>
+
+      <div class="menu__grid">
+
+        <article class="card card--feature">
+          <span class="card__tag">El favorito</span>
+          <h3 class="card__title">Tacos al pastor</h3>
+          <p class="card__text">
+            Carne adobada al estilo pastor, cortada directo del trompo, con su piña,
+            cebolla y cilantro. El motivo por el que la gente vuelve.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3 class="card__title">Tacos de bistec</h3>
+          <p class="card__text">Res a la plancha, jugosa, en tortilla de maíz.</p>
+        </article>
+
+        <article class="card">
+          <h3 class="card__title">Gringas</h3>
+          <p class="card__text">Tortilla de harina, queso fundido y pastor. Sin negociación.</p>
+        </article>
+
+        <article class="card">
+          <h3 class="card__title">Quesadillas</h3>
+          <p class="card__text">Queso derretido y la carne que elijas.</p>
+        </article>
+
+        <article class="card">
+          <h3 class="card__title">Papas asadas</h3>
+          <p class="card__text">Papa grande rellena, cargada y lista para compartir… o no.</p>
+        </article>
+
+        <article class="card">
+          <h3 class="card__title">Burritos</h3>
+          <p class="card__text">Harina rellena para el hambre en serio.</p>
+        </article>
+
+        <article class="card">
+          <h3 class="card__title">Tortas</h3>
+          <p class="card__text">Pan, carne y todo lo que le cabe.</p>
+        </article>
+
+        <article class="card">
+          <h3 class="card__title">Bebidas</h3>
+          <p class="card__text">Refrescos bien fríos y aguas del día para bajarlo todo.</p>
+        </article>
+
+      </div>
+
+      <p class="menu__note">
+        ¿Evento o pedido grande? Hacemos servicio para fiestas y reuniones.
+        <a href="tel:+528444133232">Llámanos al 844 413 3232</a> y lo cotizamos.
+      </p>
+    </div>
+  </section>
+
+  <!-- ── Nosotros ─────────────────────────────────────────── -->
+  <section class="section section--dark" id="nosotros">
+    <div class="wrap about">
+      <div class="about__copy">
+        <p class="eyebrow">La casa</p>
+        <h2 class="section__title">Una taquería de barrio<br>que nunca bajó la vara</h2>
+        <p>
+          Abrimos en <strong>diciembre de 2014</strong> sobre Blvd. Mirasierra y desde
+          entonces la fórmula es la misma: carne bien adobada, servicio rápido y
+          porciones que valen lo que cuestan.
+        </p>
+        <p>
+          El lugar es informal, con mesas al aire libre, del tipo donde te sientas
+          «solo por unos tacos» y acabas pidiendo la segunda orden. Nada de
+          protocolo: llegas, pides y comes.
+        </p>
+        <ul class="about__list">
+          <li><span aria-hidden="true">🔥</span> Trompo de pastor a la vista</li>
+          <li><span aria-hidden="true">⚡</span> Servicio rápido, incluso lleno</li>
+          <li><span aria-hidden="true">🪑</span> Mesas al aire libre</li>
+          <li><span aria-hidden="true">🛵</span> Disponible en apps de entrega</li>
+        </ul>
+      </div>
+
+      <figure class="quote">
+        <blockquote>
+          «Excelente sabor y muy buenas porciones para lo que cuesta.
+          El servicio es rapidísimo.»
+        </blockquote>
+        <figcaption>— Reseña de comensal en Saltillo</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ── Ubicación ────────────────────────────────────────── -->
+  <section class="section" id="ubicacion">
+    <div class="wrap">
+      <header class="section__head">
+        <p class="eyebrow eyebrow--dark">Dónde estamos</p>
+        <h2 class="section__title">Blvd. Mirasierra 334</h2>
+        <p class="section__sub">Col. Mirasierra, Saltillo, Coahuila.</p>
+      </header>
+
+      <div class="loc">
+        <div class="loc__map">
+          <!-- Respaldo visible si el iframe no carga (red bloqueada, sin datos,
+               bloqueador de terceros). El mapa se dibuja encima cuando sí carga. -->
+          <div class="map__fallback">
+            <p class="map__pin" aria-hidden="true">📍</p>
+            <p><strong>Blvd. Mirasierra 334</strong><br>Col. Mirasierra, Saltillo, Coah.</p>
+            <a class="btn btn--primary" target="_blank" rel="noopener"
+               href="https://www.google.com/maps/search/?api=1&query=Taco+Carpa+Blvd+Mirasierra+334+Saltillo+Coahuila">
+              Ver en Google Maps
+            </a>
+          </div>
+          <iframe
+            title="Mapa de Taco Carpa en Blvd. Mirasierra 334, Saltillo"
+            src="https://www.google.com/maps?q=Taco%20Carpa%20Blvd%20Mirasierra%20334%20Saltillo%20Coahuila&hl=es&z=16&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+
+        <div class="loc__info">
+          <div class="info__row">
+            <h3>Dirección</h3>
+            <p>Blvd. Mirasierra 334<br>Col. Mirasierra, Saltillo, Coah.</p>
+            <a class="btn btn--primary" target="_blank" rel="noopener"
+               href="https://www.google.com/maps/search/?api=1&query=Taco+Carpa+Blvd+Mirasierra+334+Saltillo+Coahuila">
+              Abrir en Google Maps
+            </a>
+          </div>
+
+          <div class="info__row">
+            <h3>Teléfono</h3>
+            <p><a href="tel:+528444133232">844 413 3232</a></p>
+            <p class="info__hint">Pide por teléfono y pasa por lo tuyo.</p>
+          </div>
+
+          <div class="info__row">
+            <h3>Ojo con esto</h3>
+            <p class="info__hint">
+              El estacionamiento en la zona es limitado. Si vienes en hora pico,
+              considera llegar caminando o pedir para llevar.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Horarios ─────────────────────────────────────────── -->
+  <section class="section section--dark" id="horarios">
+    <div class="wrap">
+      <header class="section__head">
+        <p class="eyebrow">Horarios</p>
+        <h2 class="section__title">Cuándo hay trompo</h2>
+      </header>
+
+      <ul class="hours" id="hoursList">
+        <!-- rellenado por app.js -->
+      </ul>
+
+      <p class="menu__note menu__note--light">
+        Horario de referencia (hora del centro de México). En días festivos puede
+        cambiar: <a href="tel:+528444133232">confírmalo por teléfono</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- ── Pedidos ──────────────────────────────────────────── -->
+  <section class="section cta" id="pedidos">
+    <div class="wrap cta__inner">
+      <h2 class="section__title">¿No puedes venir?<br>Que vayan los tacos.</h2>
+      <p class="section__sub">
+        Estamos en las apps de entrega de Saltillo, o llámanos y lo dejamos listo
+        para recoger.
+      </p>
+      <div class="cta__actions">
+        <a class="btn btn--primary btn--lg" href="tel:+528444133232">Llamar y ordenar</a>
+        <a class="btn btn--ghost btn--lg" target="_blank" rel="noopener"
+           href="https://www.rappi.com.mx/restaurantes/1930337980-taco-carpa">Pedir en Rappi</a>
+        <a class="btn btn--ghost btn--lg" target="_blank" rel="noopener"
+           href="https://web.didiglobal.com/mx/food/saltillo-coa/taco-carpa/5764607573509275798/">Pedir en DiDi Food</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div>
+      <a class="brand brand--footer" href="#inicio">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M3 23a13 13 0 0 1 26 0z" fill="#f2a71b"/>
+          <path d="M6 23a10 10 0 0 1 20 0z" fill="#e2521d"/>
+        </svg>
+        <span class="brand__text">Taco<em>Carpa</em></span>
+      </a>
+      <p class="footer__addr">
+        Blvd. Mirasierra 334, Col. Mirasierra<br>
+        Saltillo, Coahuila, México
+      </p>
+    </div>
+
+    <nav class="footer__nav" aria-label="Enlaces del pie">
+      <a href="#menu">Menú</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#horarios">Horarios</a>
+      <a href="tel:+528444133232">844 413 3232</a>
+      <a href="https://www.facebook.com/tacocarpasaltillo/" target="_blank" rel="noopener">Facebook</a>
+    </nav>
+  </div>
+  <div class="wrap footer__legal">
+    <p>© <span id="year">2026</span> Taco Carpa · Saltillo, Coahuila</p>
+    <p class="footer__disclaimer">
+      Datos de contacto y horario tomados de fuentes públicas; confírmalos por teléfono
+      antes de tu visita.
+    </p>
+  </div>
+</footer>
+
+<a class="fab" href="tel:+528444133232" aria-label="Llamar a Taco Carpa">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .58 3.6 1 1 0 0 1-.25 1z"/></svg>
+</a>
+
+<script src="app.js"></script>
+</body>
+</html>
