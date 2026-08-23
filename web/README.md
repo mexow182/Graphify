@@ -168,10 +168,30 @@ trámites se contrastaron con directorios notariales públicos:
 
 ## Despliegue
 
-Funciona en cualquier plataforma con soporte para Next.js. En Vercel:
+Funciona en cualquier plataforma con soporte para Next.js.
+
+### Vercel conectado al repositorio (recomendado)
+
+El sitio vive en el subdirectorio `web/` de este repositorio, así que el
+proyecto de Vercel necesita saberlo:
+
+1. En el panel de Vercel, abre el proyecto y ve a **Settings → Git**.
+2. Conecta el repositorio `mexow182/Graphify`.
+3. En **Settings → Build and Deployment**, fija el **Root Directory** en `web`.
+   Sin esto el build falla: Vercel busca el `package.json` en la raíz, donde
+   sólo está el CLI de Python.
+4. En **Settings → Environment Variables**, declara las variables del paso 4 de
+   la sección anterior para que las solicitudes de cita lleguen al despacho.
+
+Con el repositorio conectado, cada push despliega solo: la rama de producción
+va al dominio principal y cualquier otra rama genera una vista previa.
+
+### Despliegue manual
 
 ```sh
-vercel --cwd web
+cd web
+vercel
 ```
 
-Recuerda declarar ahí las variables de entorno del paso 4.
+El primer despliegue pregunta por la configuración; responde `web` cuando pida
+el directorio raíz si lo ejecutas desde la raíz del repositorio.
