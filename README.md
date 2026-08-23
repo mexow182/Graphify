@@ -45,3 +45,18 @@ uv sync
 uv run graphify edges.txt -o graph.png
 uv run pytest
 ```
+
+## Sitio web de la Notaría 97
+
+Este repositorio también aloja, en [`web/`](web/), el sitio de la **Notaría
+Pública No. 97** de Saltillo, Coahuila: una página construida con Next.js,
+TypeScript y Tailwind CSS, con agenda de citas en línea.
+
+```sh
+cd web
+npm install
+npm run dev
+```
+
+Consulta [`web/README.md`](web/README.md) para la estructura del proyecto y los
+pasos previos a publicarlo.

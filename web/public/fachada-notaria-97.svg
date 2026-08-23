@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 756" role="img"
+     aria-labelledby="fachada-titulo fachada-desc" preserveAspectRatio="xMidYMid slice">
+  <title id="fachada-titulo">Fachada de la Notaría Pública No. 97</title>
+  <desc id="fachada-desc">Ilustración de la fachada del despacho en C. Cuba 198, colonia Los Álamos, Saltillo: muro color vino con la leyenda Notaría Pública No. 97, acceso peatonal con cancel de herrería y portón de cochera.</desc>
+
+  <defs>
+    <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F1E6"/>
+      <stop offset="100%" stop-color="#EFE6D6"/>
+    </linearGradient>
+    <linearGradient id="muroVino" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0%" stop-color="#8E2230"/>
+      <stop offset="55%" stop-color="#7A1B27"/>
+      <stop offset="100%" stop-color="#66141F"/>
+    </linearGradient>
+    <linearGradient id="muroVinoAlto" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#982836"/>
+      <stop offset="100%" stop-color="#7E1C28"/>
+    </linearGradient>
+    <linearGradient id="estuco" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF7EF"/>
+      <stop offset="100%" stop-color="#EDE3D3"/>
+    </linearGradient>
+    <linearGradient id="porton" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCCFBB"/>
+      <stop offset="100%" stop-color="#C4B49C"/>
+    </linearGradient>
+    <linearGradient id="cornisa" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C9A15E"/>
+      <stop offset="60%" stop-color="#AE8747"/>
+      <stop offset="100%" stop-color="#8E6B34"/>
+    </linearGradient>
+    <linearGradient id="banqueta" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D9D2C6"/>
+      <stop offset="100%" stop-color="#C2BAAC"/>
+    </linearGradient>
+    <radialGradient id="vinieta" cx="50%" cy="42%" r="76%">
+      <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#2A0A0F" stop-opacity="0.3"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Fondo -->
+  <rect width="1200" height="756" fill="url(#cielo)"/>
+
+  <!-- Cuerpo blanco izquierdo -->
+  <rect x="0" y="40" width="300" height="640" fill="url(#estuco)"/>
+  <!-- Cuerpo blanco derecho (remate superior) -->
+  <rect x="700" y="0" width="500" height="120" fill="url(#estuco)"/>
+
+  <!-- Arco de acceso peatonal (izquierda) -->
+  <path d="M76 300 a86 86 0 0 1 172 0 V680 H76 Z" fill="url(#muroVinoAlto)"/>
+  <path d="M100 306 a62 62 0 0 1 124 0 V680 H100 Z" fill="#4E0F19"/>
+  <path d="M112 312 a50 50 0 0 1 100 0 V430 H112 Z" fill="#C9A15E" opacity="0.5"/>
+  <!-- Herrería del cancel -->
+  <g stroke="#2C1116" stroke-width="4" opacity="0.85">
+    <line x1="130" y1="430" x2="130" y2="680"/>
+    <line x1="162" y1="418" x2="162" y2="680"/>
+    <line x1="194" y1="430" x2="194" y2="680"/>
+    <line x1="100" y1="520" x2="224" y2="520"/>
+    <line x1="100" y1="600" x2="224" y2="600"/>
+  </g>
+  <path d="M130 470 q32 -26 64 0" fill="none" stroke="#2C1116" stroke-width="4" opacity="0.85"/>
+
+  <!-- Muro vino principal -->
+  <rect x="300" y="0" width="400" height="680" fill="url(#muroVinoAlto)"/>
+  <rect x="640" y="0" width="560" height="360" fill="url(#muroVino)"/>
+  <rect x="300" y="252" width="900" height="428" fill="url(#muroVino)"/>
+
+  <!-- Ventana superior con arco y montante -->
+  <path d="M356 128 a74 74 0 0 1 148 0 V232 H356 Z" fill="#F3EADB"/>
+  <path d="M368 134 a62 62 0 0 1 124 0 V222 H368 Z" fill="#3A1219"/>
+  <g stroke="#C9A15E" stroke-width="3" opacity="0.75" fill="none">
+    <path d="M372 152 a58 58 0 0 1 116 0"/>
+    <line x1="430" y1="94" x2="430" y2="222"/>
+    <line x1="392" y1="120" x2="392" y2="222"/>
+    <line x1="468" y1="120" x2="468" y2="222"/>
+  </g>
+  <!-- Ventana vertical estrecha -->
+  <rect x="596" y="34" width="26" height="66" rx="3" fill="#F3EADB"/>
+  <rect x="601" y="39" width="16" height="56" rx="2" fill="#3A1219"/>
+
+  <!-- Cornisa / repisa de latón -->
+  <rect x="236" y="236" width="446" height="26" rx="4" fill="url(#cornisa)"/>
+  <rect x="248" y="228" width="422" height="12" rx="3" fill="#DDB878"/>
+
+  <!-- Macetas sobre la repisa -->
+  <g>
+    <rect x="330" y="196" width="34" height="34" rx="4" fill="#EDE3D3"/>
+    <path d="M347 150 l16 46 h-32 Z" fill="#3F6B4A"/>
+    <rect x="430" y="196" width="34" height="34" rx="4" fill="#EDE3D3"/>
+    <path d="M447 154 l16 42 h-32 Z" fill="#4A7355"/>
+    <rect x="530" y="196" width="34" height="34" rx="4" fill="#EDE3D3"/>
+    <path d="M547 148 l16 48 h-32 Z" fill="#3F6B4A"/>
+  </g>
+
+  <!-- Leyenda principal -->
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#FBF7EF">
+    <text x="1028" y="88" text-anchor="end" font-size="52" letter-spacing="2.5">NOTARÍA</text>
+    <text x="972" y="154" text-anchor="end" font-size="52" letter-spacing="2.5">PÚBLICA</text>
+    <text x="984" y="154" font-size="26" letter-spacing="1.5">No.</text>
+    <text x="1176" y="160" text-anchor="end" font-size="118" font-weight="700" letter-spacing="1">97</text>
+  </g>
+
+  <!-- Nombre del titular -->
+  <text x="336" y="330" font-family="Georgia, 'Times New Roman', serif" font-size="27"
+        letter-spacing="1.8" fill="#F6EFE3">LIC. JORGE LUIS NÚÑEZ AGUIRRE</text>
+
+  <!-- Teléfono -->
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#F6EFE3" text-anchor="middle">
+    <text x="1052" y="288" font-size="28" letter-spacing="2">TEL.</text>
+    <text x="1052" y="330" font-size="30" letter-spacing="2">485 03 44</text>
+  </g>
+
+  <!-- Número exterior -->
+  <text x="306" y="470" font-family="Georgia, 'Times New Roman', serif" font-size="28"
+        letter-spacing="1" fill="#F1E7D6" opacity="0.92">198</text>
+
+  <!-- Portón de cochera -->
+  <rect x="364" y="380" width="808" height="292" rx="6" fill="url(#porton)"/>
+  <g stroke="#AB9A80" stroke-width="2" opacity="0.75">
+    <line x1="364" y1="452" x2="1172" y2="452"/>
+    <line x1="364" y1="524" x2="1172" y2="524"/>
+    <line x1="364" y1="596" x2="1172" y2="596"/>
+  </g>
+  <g fill="#4A423A">
+    <rect x="1046" y="428" width="72" height="14" rx="3"/>
+    <rect x="1046" y="500" width="72" height="14" rx="3"/>
+    <rect x="1046" y="572" width="72" height="14" rx="3"/>
+    <rect x="1046" y="638" width="72" height="14" rx="3"/>
+  </g>
+  <rect x="394" y="424" width="26" height="20" rx="3" fill="#5E7EA0" opacity="0.8"/>
+
+  <!-- Banqueta -->
+  <rect x="0" y="672" width="1200" height="84" fill="url(#banqueta)"/>
+  <line x1="0" y1="690" x2="1200" y2="690" stroke="#AEA69A" stroke-width="3"/>
+
+  <!-- Viñeta para integrar la imagen con la interfaz -->
+  <rect width="1200" height="756" fill="url(#vinieta)"/>
+</svg>
