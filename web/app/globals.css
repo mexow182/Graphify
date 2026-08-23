@@ -1,0 +1,245 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* ==========================================================================
+   Notaría Pública No. 97 — Sistema de diseño
+   Paleta elegante: vino (fachada), latón/oro, marfil y grafito.
+   ========================================================================== */
+
+:root {
+  --radius: 0.75rem;
+
+  /* Neutros cálidos — marfil y grafito */
+  --background: oklch(0.988 0.004 85);
+  --foreground: oklch(0.22 0.012 60);
+
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.012 60);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.22 0.012 60);
+
+  /* Vino — color institucional, derivado de la fachada */
+  --primary: oklch(0.395 0.128 21);
+  --primary-foreground: oklch(0.985 0.005 85);
+
+  /* Arena — superficies secundarias */
+  --secondary: oklch(0.955 0.009 82);
+  --secondary-foreground: oklch(0.29 0.03 30);
+
+  --muted: oklch(0.958 0.007 82);
+  --muted-foreground: oklch(0.505 0.016 60);
+
+  /* Latón — acento de detalle, nunca de masa */
+  --accent: oklch(0.735 0.098 78);
+  --accent-foreground: oklch(0.24 0.03 45);
+
+  --destructive: oklch(0.55 0.19 27);
+  --destructive-foreground: oklch(0.985 0.005 85);
+
+  --border: oklch(0.905 0.009 78);
+  --input: oklch(0.905 0.009 78);
+  --ring: oklch(0.395 0.128 21);
+
+  /* Tokens propios de marca */
+  --brand-wine: oklch(0.395 0.128 21);
+  --brand-wine-deep: oklch(0.295 0.098 22);
+  --brand-brass: oklch(0.735 0.098 78);
+  --brand-brass-soft: oklch(0.885 0.045 82);
+  --brand-ivory: oklch(0.975 0.008 84);
+  --brand-graphite: oklch(0.26 0.012 60);
+}
+
+.dark {
+  --background: oklch(0.185 0.012 40);
+  --foreground: oklch(0.955 0.008 84);
+
+  --card: oklch(0.225 0.014 38);
+  --card-foreground: oklch(0.955 0.008 84);
+  --popover: oklch(0.225 0.014 38);
+  --popover-foreground: oklch(0.955 0.008 84);
+
+  --primary: oklch(0.62 0.135 22);
+  --primary-foreground: oklch(0.985 0.005 85);
+
+  --secondary: oklch(0.275 0.018 38);
+  --secondary-foreground: oklch(0.955 0.008 84);
+
+  --muted: oklch(0.275 0.018 38);
+  --muted-foreground: oklch(0.705 0.014 70);
+
+  --accent: oklch(0.775 0.098 78);
+  --accent-foreground: oklch(0.205 0.02 40);
+
+  --destructive: oklch(0.62 0.19 27);
+  --destructive-foreground: oklch(0.985 0.005 85);
+
+  --border: oklch(0.315 0.016 38);
+  --input: oklch(0.315 0.016 38);
+  --ring: oklch(0.62 0.135 22);
+
+  --brand-wine: oklch(0.62 0.135 22);
+  --brand-wine-deep: oklch(0.42 0.115 22);
+  --brand-brass: oklch(0.775 0.098 78);
+  --brand-brass-soft: oklch(0.42 0.05 78);
+  --brand-ivory: oklch(0.955 0.008 84);
+  --brand-graphite: oklch(0.92 0.01 70);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-wine: var(--brand-wine);
+  --color-wine-deep: var(--brand-wine-deep);
+  --color-brass: var(--brand-brass);
+  --color-brass-soft: var(--brand-brass-soft);
+  --color-ivory: var(--brand-ivory);
+  --color-graphite: var(--brand-graphite);
+
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: var(--font-display), ui-serif, Georgia, Cambria,
+    "Times New Roman", Times, serif;
+  --font-geist: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --animate-fade-in: fade-in 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-fade-up: fade-up 1.1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Animaciones requeridas por el hero */
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-up {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: var(--animate-fade-in);
+  animation-delay: 0.15s;
+}
+
+.animate-fade-up {
+  animation: var(--animate-fade-up);
+  animation-delay: 0.3s;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    /* Compensa el header fijo al saltar a un ancla */
+    scroll-padding-top: 5.5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "liga" 1, "calt" 1, "kern" 1;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+    letter-spacing: -0.015em;
+  }
+
+  ::selection {
+    background-color: var(--brand-brass-soft);
+    color: var(--brand-wine-deep);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  /* Filete de latón: el único adorno recurrente del sitio */
+  .rule-brass {
+    background-image: linear-gradient(
+      to right,
+      transparent,
+      var(--brand-brass) 18%,
+      var(--brand-brass) 82%,
+      transparent
+    );
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+}
+
+/* Respeta la preferencia de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-fade-in,
+  .animate-fade-up {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
