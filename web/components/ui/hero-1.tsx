@@ -74,12 +74,17 @@ export function Hero({
       )}
 
       {/* Título */}
+      {/*
+        Color sólido a propósito. Antes el título era texto transparente con un
+        degradado recortado (`bg-clip-text`): bonito, pero si el degradado no
+        pinta el texto desaparece por completo. Con un color plano siempre se
+        lee, y el contraste sobre el fondo marfil es amplio.
+      */}
       <h1
         className="animate-fade-in mx-auto max-w-5xl -translate-y-2 text-balance
-        bg-gradient-to-br from-wine-deep from-30% to-wine-deep/55
-        bg-clip-text py-5 text-[2rem] font-semibold leading-[1.08] tracking-tight
-        text-transparent opacity-0 sm:py-6 sm:text-5xl md:text-6xl lg:text-7xl
-        dark:from-ivory dark:to-ivory/50"
+        py-5 text-[2rem] font-semibold leading-[1.08] tracking-tight
+        text-wine-deep opacity-0 sm:py-6 sm:text-5xl md:text-6xl lg:text-7xl
+        dark:text-ivory"
       >
         {title}
       </h1>

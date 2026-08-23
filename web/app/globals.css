@@ -1,6 +1,18 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
+/*
+ * La variante `dark:` se ata a la clase `.dark`, no a
+ * `prefers-color-scheme`. Por omisión Tailwind v4 la activa con la
+ * preferencia del sistema, pero los tokens de color de abajo sólo
+ * cambian bajo `.dark`: sin esta línea, quien tuviera el sistema en
+ * oscuro veía el título casi blanco sobre el fondo marfil.
+ *
+ * El sitio se muestra siempre en claro. Para habilitar el tema oscuro
+ * basta añadir la clase `dark` al <html>.
+ */
+@custom-variant dark (&:where(.dark, .dark *));
+
 /* ==========================================================================
    Notaría Pública No. 97 — Sistema de diseño
    Paleta elegante: vino (fachada), latón/oro, marfil y grafito.
